@@ -51,7 +51,7 @@ Either the open source and cross platform Mono runtime OR Microsoft .NET Framewo
 - Does not validate the new name when you paste into it, or use cut or undo via the mouse.
 
 For more details, or new issues check
-http://code.google.com/p/lazyrenamer/issues/list?q=label:Type-Defect
+https://github.com/AlisterH/lazyrenamer/issues
 
 ---
 
